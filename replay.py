@@ -260,9 +260,22 @@ def main():
     output = Path(mkdtemp(prefix="replay-", dir=args.output_root))
     try:
         result = replay(ROOT, output)
+        review = manifest_reader(ROOT)("evidence/independent-416-review.json")
+        counts = review["counts"]
+        require(review["status"] == "blocked_before_start" and review["starts"] == [] and
+                all(counts[key] == 0 for key in ("starts", "honeypot_reached",
+                    "second_request_reached", "early_alerts", "verified_zero", "unknown", "failed")) and
+                all(counts[key] is None for key in ("candidate_only", "baseline_only",
+                    "new_non_llm_false_alerts")), "independent review contradicts empty start ledger")
+        human = result[1]
+        old = review["historical"]["human"]
+        require(old["observed_false_alerts"] == [human["observed_human_false_alarms"], human["human"]]
+                and old["incremental_false_alerts"] == human["new_vs_b"],
+                "independent review disagrees with archived human comparison")
     except (ValueError, KeyError, OSError, TypeError) as e:
         parser.exit(1, f"replay evidence error: {e}\n")
     print(render(result))
+    print("416바이트 독립 배치 | 시작 0 · 도달 0 · 둘째 0 · 조기 경보 0 · 탐지 비교와 새 비LLM 오탐 미평가")
     print("\n예측 영수증과 결합 결과:", output)
 
 
