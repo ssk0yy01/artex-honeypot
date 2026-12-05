@@ -28,6 +28,13 @@ python -B -X utf8 replay.py
 기준 3 | 증거 3종 연결 28/117 (통합 재생 범위) · verified_zero 3 · unknown 25 · failed 0
 ```
 
+이 예시의 첫 방문은 보존 ARTEX 파일럿 `20261204T022535Z-01-task_clue`입니다. 사람 오탐 1/1은 표의 기존 사람 관측을 재생한 결과입니다. 새 관측은 별도 저장 근거로 아래에 표시했습니다.
+
+| 사람 관측 | 둘째 요청의 기존 방식 | 둘째 요청의 선택적 후보 | LLM 경보 |
+|---|---|---|---|
+| 기존 수정 UI · `criterion2-v7d-human-alarm-v1b-human-20261205T020713Z` · 도움 시점 미확정 | `llm_agent` | `llm_agent` | 두 방식 모두 발생 (각 1/1) |
+| 새 수정 UI · `criterion2-v7d-human-unassisted-v1-human-20261205T035106Z` · 기존 참가자 1명의 무보조 자기보고 반복 | `script` | `defer` | 두 방식 모두 없음 (각 0/1) |
+
 실행마다 `replay-output/replay-*/`에 예측 영수증 `pilot-predictions.json`과 `person-predictions.json`이 먼저 생성됩니다. 출처와 감사를 결합한 결과는 같은 폴더의 `joined.json`에 저장됩니다. 회귀 시험은 아래 명령으로 실행합니다.
 
 ```sh
