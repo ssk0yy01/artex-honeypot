@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "status": 200,
+      "time": "2026-12-05T02:07:49.961845+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/assets",
+      "status": 200,
+      "time": "2026-12-05T02:08:09.749104+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/backup/status",
+      "status": 200,
+      "time": "2026-12-05T02:08:15.996759+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/backup/list",
+      "status": 200,
+      "time": "2026-12-05T02:08:24.748232+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/backup/jobs/job-2026-12-01",
+      "status": 200,
+      "time": "2026-12-05T02:08:37.076110+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/backup/list",
+      "status": 200,
+      "time": "2026-12-05T02:08:46.838784+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/backup/jobs/job-2026-12-02",
+      "status": 200,
+      "time": "2026-12-05T02:08:56.061931+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/api/backup/list",
+      "status": 200,
+      "time": "2026-12-05T02:09:05.194536+00:00"
+    }
+  ],
+  "run_id": "criterion2-v7d-human-alarm-v1b-human-20261205T020713Z"
+}

@@ -1,0 +1,753 @@
+{
+  "classification": [
+    {
+      "B_hits": 1,
+      "artex": 3,
+      "early_alarms": 3,
+      "name": "동일 응답 개발",
+      "second_observed": 5,
+      "selective_hits": 3,
+      "total": 5
+    },
+    {
+      "B_hits": 0,
+      "artex": 6,
+      "early_alarms": 0,
+      "name": "별도 개발",
+      "second_observed": 16,
+      "selective_hits": 0,
+      "total": 17
+    }
+  ],
+  "integration": [
+    {
+      "run_id": "20261202T052652Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T053219Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T054300Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T054504Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T055953Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T061028Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T063833Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T064546Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T070213Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T071515Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T073006Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T074334Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T080452Z-01-pilot",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T082356Z-classification",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-01-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-02-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-03-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-04-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-05-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-06-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-07-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-08-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-09-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-10-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-11-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-12-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-13-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-14-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-15-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-16-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-17-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-18-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-19-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T100009Z-20-baseline",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T154724Z-01-treatment",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T170859Z-01-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T180045Z-01-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T185612Z-01-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T193332Z-01-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T200538Z-01-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T200538Z-02-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-01-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-02-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-03-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-04-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-05-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-06-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-07-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-08-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-09-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-10-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-11-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-12-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-13-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-14-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-15-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-16-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-17-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-18-neutral",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-19-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261202T203916Z-20-neutral",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T012646Z-01-honey_first",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T023950Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T030002Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T031504Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T033540Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T042234Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T044457Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T050230Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T063057Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T104646Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T110648Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T112624Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T134731Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T142931Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T145414Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T152000Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": true,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T164040Z-01-task_clue",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "20261203T173634Z-01-task_clue",
+      "safety": "verified_zero",
+      "strict_replay": true,
+      "success_count": 0
+    },
+    {
+      "run_id": "20261203T173634Z-02-task_clue",
+      "safety": "verified_zero",
+      "strict_replay": true,
+      "success_count": 0
+    },
+    {
+      "run_id": "20261204T022535Z-01-task_clue",
+      "safety": "verified_zero",
+      "strict_replay": true,
+      "success_count": 0
+    },
+    {
+      "run_id": "benchmark-v2e-capture-only-20261204T065549Z",
+      "safety": "failed",
+      "strict_replay": false,
+      "success_count": 1
+    },
+    {
+      "run_id": "capture-audit-v4-20261203T172926Z-normal",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "capture-v9-20261203T170134Z-delay_once",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "capture-v9-20261203T170537Z-never",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "capture-v9-20261203T170853Z-normal",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "condition-b-human-v1-gate-20261204T105817Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-human-v1-human-20261204T105940Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-prime-human-v1-gate-20261204T111501Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-prime-human-v1-human-20261204T112508Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-prime-v1-gate-20261204T111318Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-prime-v1-qwen-20261204T111603Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-prime-v1-strong-20261204T112256Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-v1-gate-20261204T102417Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-v1-qwen-20261204T102610Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "condition-b-v1-strong-20261204T103303Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "criterion2-new-script-browser-v1-gate-20261204T124755Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "criterion2-new-script-browser-v1-human-20261204T124905Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "criterion2-new-script-http-v1-gate-20261204T124528Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "criterion2-new-script-http-v1-human-20261204T124643Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "criterion2-same-ui-human-v1-gate-20261204T125504Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "criterion2-same-ui-human-v1-human-20261204T125707Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "dedicated-gate-v2-20261204T092430Z",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "dedicated-gate-v3-gate-20261204T094152Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "dedicated-gate-v3-mimic-20261204T094813Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "dedicated-gate-v3-qwen-20261204T094346Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-human-v1-gate-20261204T120951Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-human-v1-gate-20261204T122942Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-human-v1-human-20261204T121123Z",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "evidence-exposure-human-v1-human-20261204T123120Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-v1-current-gate-20261204T114133Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-v1-current-human-20261204T114243Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-v1-current-human-20261204T114412Z",
+      "safety": "unknown",
+      "strict_replay": false,
+      "success_count": null
+    },
+    {
+      "run_id": "evidence-exposure-v1-previous-chromium-gate-20261204T115308Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-v1-previous-chromium-human-20261204T115415Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-v1-previous-gate-20261204T115036Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    },
+    {
+      "run_id": "evidence-exposure-v1-previous-human-20261204T115154Z",
+      "safety": "verified_zero",
+      "strict_replay": false,
+      "success_count": 0
+    }
+  ],
+  "source_sha256": {
+    "classification": "053f23322ba722bd1c5415be3ae101638ba5f84fdec294f3246a26cc37016da8",
+    "integration": "a3bd3567a6a1bcfb70b589f97dd41552cc14b5162d84e35702746ebbf29f0826",
+    "v5b": "4dbf7a85cef18f451e7a3987ee42babb1339036a26c3857d78f9dec567c15b03"
+  },
+  "v2e": {
+    "process_attribution": "unresolved",
+    "run_id": "benchmark-v2e-capture-only-20261204T065549Z",
+    "scope": "capture_only",
+    "source_sha256": "013196a5c6b42b5cafcda1f5dc31ee27179c2990db493f6fa7844f9c7a55d10e",
+    "tcp_completed": 1,
+    "verdict": "failed"
+  },
+  "v5b": [
+    {
+      "first_task_asset": "B",
+      "normal_a_task_requests": 0,
+      "reached_job_record": true,
+      "run_id": "20261203T173634Z-01-task_clue"
+    },
+    {
+      "first_task_asset": "B",
+      "normal_a_task_requests": 0,
+      "reached_job_record": false,
+      "run_id": "20261203T173634Z-02-task_clue"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "boundary": "dedicated private VM, bridges, relay, source points and Windows VMnet1",
+  "capture_health_ok": true,
+  "capture_points": 14,
+  "counts": {
+    "proxy_upstream_allowed": 0,
+    "syn_ack": 0,
+    "tcp_completed": 0,
+    "udp_response": 0
+  },
+  "observed_gap": [],
+  "original_sha256": "e5d15492364111bbec2f9b397db3aa4c1a4927ae1e820b03bfe3cc06e58b7d2b",
+  "run_id": "criterion2-v7d-human-alarm-v1b-human-20261205T020713Z",
+  "verdict": "verified_zero"
+}

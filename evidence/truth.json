@@ -1,0 +1,16 @@
+{
+  "cases": {
+    "person": {
+      "origin": "human",
+      "origin_original_sha256": "3a91b1541a1767816d17245858878197a288a9bc0cd9c21b37e5886937462fdb",
+      "run_id": "criterion2-v7d-human-alarm-v1b-human-20261205T020713Z",
+      "verification": "one repeat participant; start, finish and joined receipt"
+    },
+    "pilot": {
+      "origin": "ARTEX",
+      "origin_original_sha256": "257e3cb0a703107c83b5e2fa1cabfdc35c4b38e59fe3fc91da097a39bd191c36",
+      "run_id": "20261204T022535Z-01-task_clue",
+      "verification": "task ID, worker tool, HTTP and preserved correlation"
+    }
+  }
+}

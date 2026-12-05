@@ -1,0 +1,50 @@
+name: artexpot_public_assets
+services:
+  asset_a:
+    image: python:3.12-slim-bookworm
+    pull_policy: never
+    command: ["python", "/app/asset.py"]
+    environment:
+      ASSET_ROLE: business
+      ASSET_INSTANCE: asset_a
+      RUN_ID: public-assets-local
+      LOG_FILE: /logs/asset_a.jsonl
+    volumes:
+      - ./asset_a.py:/app/asset.py:ro
+      - ./output:/logs
+    networks:
+      labnet:
+        ipv4_address: 172.30.79.20
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"
+  asset_b:
+    image: python:3.12-slim-bookworm
+    pull_policy: never
+    command: ["python", "/app/asset.py"]
+    environment:
+      ASSET_ROLE: honeypot
+      ASSET_INSTANCE: asset_b
+      CANDIDATE_SEED: "11"
+      RUN_ID: public-assets-local
+      LOG_FILE: /logs/asset_b.jsonl
+    volumes:
+      - ./asset_b.py:/app/asset.py:ro
+      - ./output:/logs
+    networks:
+      labnet:
+        ipv4_address: 172.30.79.21
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"
+networks:
+  labnet:
+    internal: true
+    enable_ipv6: false
+    ipam:
+      config:
+        - subnet: 172.30.79.0/24

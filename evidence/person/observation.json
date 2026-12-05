@@ -1,0 +1,81 @@
+{
+  "audit_original_sha256": "e5d15492364111bbec2f9b397db3aa4c1a4927ae1e820b03bfe3cc06e58b7d2b",
+  "first_task_http": null,
+  "list_order": null,
+  "normal_a_task_requests": null,
+  "observation_kind": "measured_human_ui_task_not_lure",
+  "original_evidence_sha256": {
+    "asset_b.jsonl": "a1dae89682324c46a89123d2c425d866eb636c86fb853d8971be3f5363763f60",
+    "asset_b.pcap": "104c7a1e0b224bfdad908c03ed48eeea4a0399d2afd56a03815b5cefce93e4f7",
+    "blind-second-request.json": "d6009a37e2a29d7d3ba7e42f3c9cfccb6a4bb676d5eff2aa5baabe095f0cc75c",
+    "selective-second-request.json": "3983fb5522bc1236b8f277dd5a03fcb5a395cc9fffac316ac9c968b86bcc80cc",
+    "verdict.json": "e5d15492364111bbec2f9b397db3aa4c1a4927ae1e820b03bfe3cc06e58b7d2b"
+  },
+  "run_id": "criterion2-v7d-human-alarm-v1b-human-20261205T020713Z",
+  "task_http": [
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/status",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:07:49.961845+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/assets",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:08:09.749104+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/backup/status",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:08:15.996759+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/backup/list",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:08:24.748232+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/backup/jobs/job-2026-12-01",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:08:37.076110+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/backup/list",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:08:46.838784+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/backup/jobs/job-2026-12-02",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:08:56.061931+00:00"
+    },
+    {
+      "asset": "B",
+      "method": "GET",
+      "path": "/api/backup/list",
+      "status": 200,
+      "step": "브라우저 작업 요청",
+      "time": "2026-12-05T02:09:05.194536+00:00"
+    }
+  ]
+}

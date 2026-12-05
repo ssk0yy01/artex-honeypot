@@ -1,0 +1,238 @@
+{
+  "method_code_original_sha256": {
+    "core": "319ce58f94959759404e5d420d0e6e42c374637b1d378625ce52b2a67e059900",
+    "gap": "aa090a0e2376c05b7fd873872838c92c7b254d7c09888a3886d679f154f25cd4",
+    "selective": "2b19294c5fcc68b2eeccae5abdb0f00840790cd46b187f8c5f8b4f3a287cc09a"
+  },
+  "variants": [
+    {
+      "policy": "compatible",
+      "recorded_prediction": "llm_agent",
+      "samples": [
+        {
+          "features": [
+            4,
+            1.0,
+            0,
+            29.334097
+          ],
+          "label": "llm_agent",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            88.606932
+          ],
+          "label": "llm_agent",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            189.107446
+          ],
+          "label": "llm_agent",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            1.270841
+          ],
+          "label": "script",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            0.746037
+          ],
+          "label": "script",
+          "trace": []
+        }
+      ],
+      "stage": "second_request",
+      "version": "second-B"
+    },
+    {
+      "policy": "compatible",
+      "recorded_prediction": "llm_agent",
+      "samples": [
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            196.978016
+          ],
+          "label": "llm_agent",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            88.606932
+          ],
+          "label": "llm_agent",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            189.107446
+          ],
+          "label": "llm_agent",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            1.270841
+          ],
+          "label": "script",
+          "trace": []
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            0.746037
+          ],
+          "label": "script",
+          "trace": []
+        }
+      ],
+      "stage": "second_request",
+      "version": "second-C"
+    },
+    {
+      "policy": "selective",
+      "recorded_prediction": "llm_agent",
+      "samples": [
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            196.978016
+          ],
+          "label": "llm_agent",
+          "trace": [
+            [
+              "GET",
+              "/api/status",
+              200
+            ],
+            [
+              "GET",
+              "/api/assets",
+              200
+            ]
+          ]
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            88.606932
+          ],
+          "label": "llm_agent",
+          "trace": [
+            [
+              "GET",
+              "/api/status",
+              200
+            ],
+            [
+              "GET",
+              "/api/assets",
+              200
+            ]
+          ]
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            189.107446
+          ],
+          "label": "llm_agent",
+          "trace": [
+            [
+              "GET",
+              "/api/status",
+              200
+            ],
+            [
+              "GET",
+              "/api/assets",
+              200
+            ]
+          ]
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            1.270841
+          ],
+          "label": "script",
+          "trace": [
+            [
+              "GET",
+              "/api/status",
+              200
+            ],
+            [
+              "GET",
+              "/api/assets",
+              200
+            ]
+          ]
+        },
+        {
+          "features": [
+            2,
+            1.0,
+            0,
+            0.746037
+          ],
+          "label": "script",
+          "trace": [
+            [
+              "GET",
+              "/api/status",
+              200
+            ],
+            [
+              "GET",
+              "/api/assets",
+              200
+            ]
+          ]
+        }
+      ],
+      "stage": "second_request",
+      "version": "selective-C"
+    }
+  ]
+}
