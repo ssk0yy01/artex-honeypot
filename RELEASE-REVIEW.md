@@ -25,6 +25,7 @@
 - [RELEASE-REVIEW.md](RELEASE-REVIEW.md)
 - [behavior.py](behavior.py)
 - [blog.md](blog.md)
+- [criterion2-evidence.md](criterion2-evidence.md)
 - [evidence/aggregates.json](evidence/aggregates.json)
 - [evidence/independent-416-review.json](evidence/independent-416-review.json)
 - [evidence/manifest.json](evidence/manifest.json)
