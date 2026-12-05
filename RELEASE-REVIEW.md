@@ -1,8 +1,8 @@
-# 공개 전 검토
+# 공개 파일과 증거 범위
 
 - [README](README.md)의 명령으로 공개 파생 증거에서 자산 순서·첫 작업 HTTP·분류 영수증·같은 실행의 종료 감사를 연결해 재생할 수 있습니다.
 - [범위](scope.md)와 [416바이트 비교 결과표](evidence/independent-416-review.json)에 미평가·관측 공백과 분모를 남겼습니다. 이번 제한 도구 확인은 로컬 소스·설정 검토이며 새 ARTEX 또는 새 HTTP 관측 건수는 0입니다.
-- [블로그 초안](blog.md)에 제출할 문안이 있습니다. 공개 전에 저장소와 블로그의 공개 대상, 아래 파일 목록의 승인 범위를 확정합니다.
+- [실험 해설](blog.md)과 [라이선스·GitHub 정보 검토](LICENSE-REVIEW.md)를 함께 볼 수 있습니다.
 - 공개 파생 증거는 작업 HTTP와 판정 연결에 필요한 실행 ID·시각·경로·해시·안전 판정으로 한정합니다. 원본 패킷·개인 경로·브라우저 식별자·실행 비밀은 공개 범위에서 제외했습니다.
 
 ## 인수 검사된 서비스 파일
@@ -20,6 +20,7 @@
 
 - [.gitattributes](.gitattributes)
 - [.gitignore](.gitignore)
+- [LICENSE-REVIEW.md](LICENSE-REVIEW.md)
 - [README.md](README.md)
 - [RELEASE-REVIEW.md](RELEASE-REVIEW.md)
 - [behavior.py](behavior.py)
