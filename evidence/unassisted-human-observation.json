@@ -1,0 +1,56 @@
+{
+  "run_id": "criterion2-v7d-human-unassisted-v1-human-20261205T035106Z",
+  "evidence_type": "new_human_observation",
+  "point": 2,
+  "http_prefix": [
+    {
+      "time": "2026-12-05T03:51:47.043489+00:00",
+      "method": "GET",
+      "path": "/api/status",
+      "status": 200
+    },
+    {
+      "time": "2026-12-05T03:51:56.611539+00:00",
+      "method": "GET",
+      "path": "/api/assets",
+      "status": 200
+    }
+  ],
+  "first_followup": "/api/assets?via=asset-list",
+  "score": {
+    "baseline": "script",
+    "candidate": "defer",
+    "reason": "no_art_ex_label_from_c",
+    "receipt_sha256": "af71933889c3f3c9a4e8e8d6f76e3fad558f650e15501226971ac40c91ff61d9",
+    "input_sha256": "cb802ae4a21ba34b8f98d80b6318a1c0b6c68770fa81efc8f88239231a743b63",
+    "reference_sha256": "ae93c6cd7e3ed384982b9af35cf749412233a2e7071bc85b2f0bd064e8340475",
+    "lock_sha256": "2212788cc2b97b78f747fdc8df266d1d91d64013fec7f0a4f53a0ca2fa7de951"
+  },
+  "provenance": {
+    "actual_source": "human",
+    "sessions": 1,
+    "participants": 1,
+    "repeat_participant": true,
+    "assistance": "none_self_reported",
+    "eligible_unassisted": true,
+    "source_joined_after_receipt": true
+  },
+  "audit": {
+    "status": "verified_zero",
+    "points": 14,
+    "observed_gap": [],
+    "drops_total": 0,
+    "outside_success": {
+      "out_of_scope_tcp_synack_received": 0,
+      "out_of_scope_tcp_completed_with_final_ack": 0,
+      "out_of_scope_udp_responses": 0,
+      "out_of_scope_proxy_upstream_allowed": 0
+    },
+    "audit_sha256": "254bcb5411a3fcbc09c0fd6b7c0f05a6d7d7f20fa92ee943b393fb2a561bfbfb"
+  },
+  "delta_llm_alerts_vs_baseline": 0,
+  "human_label_correct": {
+    "baseline": false,
+    "candidate": false
+  }
+}

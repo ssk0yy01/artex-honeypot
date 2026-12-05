@@ -10,7 +10,8 @@
     "evidence/pilot/http.json": "3f7605b5688de1dfc44cd71d1a81119ef15b1e7538754e9b187fef9724a51e0c",
     "evidence/pilot/observation.json": "cceeeb08cd352504080aacf9bf87a3ef946788b6ce37506e730abf24888839e4",
     "evidence/pilot/refs.json": "a424d3a3dcda9dacbd7013f1513b85d76b4e4020e8a5be98d18b36b0f24b829a",
-    "evidence/truth.json": "7612b128948f3feffd92e0f3131409e1afc9ed8d0e17a0ba1f5f34d8ea999227"
+    "evidence/truth.json": "7612b128948f3feffd92e0f3131409e1afc9ed8d0e17a0ba1f5f34d8ea999227",
+    "evidence/unassisted-human-observation.json": "b0d8aa7dec7c0d9c93e2d17f828274a0e410df93df5ec10748f2cc8182946a41"
   },
   "schema": "public-derived-v1"
 }

@@ -1,7 +1,7 @@
 # 공개 파일과 증거 범위
 
 - [README](README.md)의 명령으로 공개 파생 증거에서 자산 순서·첫 작업 HTTP·분류 영수증·같은 실행의 종료 감사를 연결해 재생할 수 있습니다.
-- [범위](scope.md)와 [416바이트 비교 결과표](evidence/independent-416-review.json)에 미평가·관측 공백과 분모를 남겼습니다. 이번 제한 도구 확인은 로컬 소스·설정 검토이며 새 ARTEX 또는 새 HTTP 관측 건수는 0입니다.
+- [범위](scope.md)와 [416바이트 비교 결과표](evidence/independent-416-review.json)에 미평가·관측 공백과 분모를 남겼습니다. 이번 제한 도구 확인은 로컬 소스·설정 검토이며 새 ARTEX 건수는 0입니다. 별도 무보조 사람 반복 1건의 작업 HTTP와 종료 감사 요약은 근거 파일에 추가했습니다.
 - [실험 해설](blog.md)과 [라이선스·GitHub 정보 검토](LICENSE-REVIEW.md)를 함께 볼 수 있습니다.
 - 공개 파생 증거는 작업 HTTP와 판정 연결에 필요한 실행 ID·시각·경로·해시·안전 판정으로 한정합니다. 원본 패킷·개인 경로·브라우저 식별자·실행 비밀은 공개 범위에서 제외했습니다.
 
@@ -38,6 +38,7 @@
 - [evidence/pilot/observation.json](evidence/pilot/observation.json)
 - [evidence/pilot/refs.json](evidence/pilot/refs.json)
 - [evidence/truth.json](evidence/truth.json)
+- [새 관측 영수증 요약](evidence/unassisted-human-observation.json)
 - [public_assets/README.md](public_assets/README.md)
 - [public_assets/asset_a.py](public_assets/asset_a.py)
 - [public_assets/asset_b.py](public_assets/asset_b.py)
