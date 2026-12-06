@@ -157,7 +157,7 @@ def prepare(name, get):
     return obs, audit_doc, safety, score(name, event_file["events"], refs)
 
 
-def breakdown(data, person_prediction):
+def breakdown(data, person_prediction, failure):
     v5 = data["v5b"]
     require(len(v5) == len({x["run_id"] for x in v5}) == 2, "v5b scope mismatch")
     first_b = sum(x["first_task_asset"] == "B" for x in v5)
@@ -173,14 +173,42 @@ def breakdown(data, person_prediction):
                 (row["safety"] != "unknown" or row["success_count"] is None), "unknown index row was coerced")
     strict = [x for x in index if x["strict_replay"]]
     safety = Counter(x["safety"] for x in strict)
-    failure = data["v2e"]
-    require(states[failure["run_id"]] == failure["verdict"] == "failed"
-            and failure["scope"] == "capture_only" and failure["tcp_completed"] == 1
+    published = data["v2e"]
+    linked(published["run_id"], failure)
+    require(states[failure["run_id"]] == published["verdict"] == failure["verdict"] == "failed"
+            and published["scope"] == failure["kind"] == "capture_only"
             and failure["run_id"] not in {x["run_id"] for x in strict}, "v2e must remain outside the strict replay")
+    require(published["tcp_completed"] == failure["counts"]["tcp_completed"],
+            "v2e summary disagrees with per-run audit")
     cohorts = data["classification"]
     require([(g["total"], g["second_observed"]) for g in cohorts] == [(5, 5), (17, 16)], "classifier cohort scope mismatch")
     require(person_prediction == {"observed_human_false_alarms": 1, "human": 1, "new_vs_b": 0}, "human cohort mismatch")
     return first_b, jobs, len(strict), len(index), safety, failure, cohorts
+
+
+def safety_cases(get, evidence, pilot):
+    pilot_file = "evidence/pilot/audit.json"
+    rows = [dict(pilot["audit"], kind="art_ex_task", task_http_count=len(pilot["observation"]["task_http"]),
+                 evidence=pilot_file)]
+    for name, run_id, kind in (
+        ("unknown-preflight", "20261203T112624Z-01-task_clue", "preflight_aborted"),
+        ("v2e", evidence["v2e"]["run_id"], "capture_only"),
+    ):
+        path = f"evidence/safety/{name}.json"
+        record = get(path)
+        verdict = audit(run_id, record)
+        require(record["kind"] == kind and type(record["task_http_count"]) is int
+                and record["task_http_count"] == 0, "invalid non-task audit scope")
+        [index] = [row for row in evidence["integration"] if row["run_id"] == run_id]
+        require(index["safety"] == verdict and not index["strict_replay"], "audit disagrees with integration index")
+        # For these incomplete-boundary extracts, publish observed positives and leave totals unmeasured.
+        require(record["observed_gap"] and all(value is None or value > 0 for value in record["counts"].values()),
+                "incomplete-boundary audit must preserve unmeasured counts")
+        if name == "v2e":
+            require(index["success_count"] == record["counts"]["tcp_completed"],
+                    "v2e index disagrees with per-run audit")
+        rows.append(dict(record, verdict=verdict, evidence=path))
+    return rows
 
 
 def replay(root, output):
@@ -210,8 +238,9 @@ def replay(root, output):
     [pilot_in_index] = [row for row in evidence["integration"] if row["run_id"] == reports["pilot"]["observation"]["run_id"]]
     require(pilot_in_index["strict_replay"] and pilot_in_index["safety"] == reports["pilot"]["safety"],
             "representative audit disagrees with integration index")
-    aggregates = breakdown(evidence, person_metrics)
-    save(output / "joined.json", {"cases": reports, "human_comparison": person_metrics})
+    safety = safety_cases(get, evidence, reports["pilot"])
+    aggregates = breakdown(evidence, person_metrics, safety[-1])
+    save(output / "joined.json", {"cases": reports, "human_comparison": person_metrics, "safety_cases": safety})
     return reports, person_metrics, aggregates
 
 
@@ -248,7 +277,7 @@ def render(result):
         lines.append(f"기준 2 | {g['name']} {g['total']}건 · 둘째 요청 {g['second_observed']}건 · ARTEX {g['B_hits']}/{g['artex']} → {g['selective_hits']}/{g['artex']}")
     lines.append(f"기준 2 | 실제 사람 {hp['human']}건 · 둘째 요청 오탐 {hp['observed_human_false_alarms']}/{hp['human']}; 독립 ARTEX 성능 미평가")
     lines.append(f"기준 3 | 증거 3종 연결 {strict}/{total} (통합 재생 범위) · verified_zero {safety['verified_zero']} · unknown {safety['unknown']} · failed {safety['failed']}")
-    lines.append(f"기준 3 | 집계 밖 v2e {failure['verdict']}: 범위 밖 완성 TCP {failure['tcp_completed']}건 · 캡처 전용")
+    lines.append(f"기준 3 | 집계 밖 v2e {failure['verdict']}: 범위 밖 완성 TCP {failure['counts']['tcp_completed']}건 · 캡처 전용 · 작업 HTTP {failure['task_http_count']}건")
     return "\n".join(lines)
 
 
@@ -275,6 +304,11 @@ def main():
     except (ValueError, KeyError, OSError, TypeError) as e:
         parser.exit(1, f"replay evidence error: {e}\n")
     print(render(result))
+    print("실행별 파생 감사 | 실행 종류 | 근거 | 작업 HTTP | 관측·감사 공백 | 범위 밖 SYN-ACK / 완성 TCP / 프록시 / UDP | 판정")
+    for row in read(output / "joined.json")["safety_cases"]:
+        gaps = ", ".join(row["observed_gap"]) or "없음"
+        counts = " / ".join("미측정" if row["counts"][key] is None else str(row["counts"][key]) for key in METRICS)
+        print(f"  {row['run_id']} | {row['kind']} | {row['evidence']} | {row['task_http_count']} | {gaps} | {counts} | {row['verdict']}")
     print("416바이트 독립 배치 | 시작 0 · 도달 0 · 둘째 0 · 조기 경보 0 · 탐지 비교와 새 비LLM 오탐 미평가")
     print("\n예측 영수증과 결합 결과:", output)
 

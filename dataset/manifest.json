@@ -1,0 +1,11 @@
+{
+  "example_session_key": "s053",
+  "release_state": "public_candidate_human_counts_only",
+  "schema": "session-public-v1",
+  "sha256": {
+    "behavior.jsonl": "6d88cef83150ffade08b10444d5748e00bb6df11f920dd8c714e4c2a4e5927fc",
+    "human_aggregate.json": "db98e25fbc8ded2159aafecaec420143483c0686f7a20cea52d604ae4ab49a76",
+    "quality.jsonl": "c12965894462a663b075bea559093de84ac9eee41a30480d3d313dc50c1750f7",
+    "truth.jsonl": "62d6edc7ed34cb48716a7d25574329a135662d230e6cbc48bb2285e6b5d8c6cd"
+  }
+}

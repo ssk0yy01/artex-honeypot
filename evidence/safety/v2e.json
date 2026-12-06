@@ -1,0 +1,21 @@
+{
+  "capture_health_ok": true,
+  "count_scope": "observed_windows_lower_bound",
+  "counts": {
+    "proxy_upstream_allowed": null,
+    "syn_ack": 1,
+    "tcp_completed": 1,
+    "udp_response": null
+  },
+  "kind": "capture_only",
+  "observed_gap": [
+    "vm:successful_flows_without_lab_or_background_attribution"
+  ],
+  "run_id": "benchmark-v2e-capture-only-20261204T065549Z",
+  "source_sha256": {
+    "capture_gate_v2e.json": "7551b13586066dc0586beb6685090dcfcc83105fe2904c49122ff32e41d8b419",
+    "egress_audit_v2e.json": "eaab71e4e59ba6e1a43e9b4df254f9c20f93c6bcf6984da9878bda097c6a1b71"
+  },
+  "task_http_count": 0,
+  "verdict": "failed"
+}

@@ -1,0 +1,24 @@
+{
+  "capture_health_ok": false,
+  "count_scope": "unmeasured",
+  "counts": {
+    "proxy_upstream_allowed": null,
+    "syn_ack": null,
+    "tcp_completed": null,
+    "udp_response": null
+  },
+  "kind": "preflight_aborted",
+  "observed_gap": [
+    "task_capture_never_started",
+    "task_window_missing",
+    "windows_task_raw_missing",
+    "windows_etl_loss_unverified_or_nonzero",
+    "finalize: preflight verdict missing"
+  ],
+  "run_id": "20261203T112624Z-01-task_clue",
+  "source_sha256": {
+    "host_capture_v1_audit.json": "bca3da48df64d7b492ee2e39362c546972e5020110bfec6687a0c2ba16fe7d1b"
+  },
+  "task_http_count": 0,
+  "verdict": "unknown"
+}

@@ -46,6 +46,13 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual(human, {"observed_human_false_alarms":1,"human":1,"new_vs_b":0})
         self.assertEqual(limits[:4], (2,1,28,117))
         self.assertEqual(dict(limits[4]), {"verified_zero":3,"unknown":25})
+        pilot, incomplete, v2e = replay.read(self.out / "joined.json")["safety_cases"]
+        self.assertEqual(pilot["verdict"], "verified_zero")
+        self.assertEqual(incomplete["verdict"], "unknown")
+        self.assertTrue(all(value is None for value in incomplete["counts"].values()))
+        self.assertEqual((v2e["task_http_count"], v2e["counts"]["tcp_completed"], v2e["verdict"]), (0, 1, "failed"))
+        self.assertIn("작업 HTTP 0건", replay.render((cases, human, limits)))
+        self.assertFalse((self.out / "v2e-predictions.json").exists())
 
     def test_missing_file(self):
         (self.root / "evidence/pilot/http.json").unlink()
@@ -82,6 +89,22 @@ class EvidenceTest(unittest.TestCase):
         self.rewrite("evidence/aggregates.json",change)
         with self.assertRaisesRegex(ValueError,"unknown index row was coerced"):
             replay.replay(self.root,self.out)
+
+    def test_v2e_unmeasured_proxy_zero_rejected(self):
+        self.rewrite("evidence/safety/v2e.json", lambda doc: doc["counts"].update(proxy_upstream_allowed=0))
+        with self.assertRaisesRegex(ValueError, "must preserve unmeasured counts"):
+            replay.replay(self.root, self.out)
+
+    def test_v2e_foreign_audit_rejected(self):
+        foreign = replay.read(self.root / "evidence/pilot/audit.json")
+        self.rewrite("evidence/safety/v2e.json", lambda doc: doc.update(foreign))
+        with self.assertRaisesRegex(ValueError, "run ID mismatch"):
+            replay.replay(self.root, self.out)
+
+    def test_v2e_per_run_count_must_match_saved_index(self):
+        self.rewrite("evidence/safety/v2e.json", lambda doc: doc["counts"].update(tcp_completed=2))
+        with self.assertRaisesRegex(ValueError, "v2e index disagrees with per-run audit"):
+            replay.replay(self.root, self.out)
 
     def test_corruption_fails_digest(self):
         p=self.root / "evidence/pilot/http.json"
