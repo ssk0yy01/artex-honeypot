@@ -26,6 +26,12 @@
 - [behavior.py](behavior.py)
 - [blog.md](blog.md)
 - [criterion2-evidence.md](criterion2-evidence.md)
+- [dataset/README.md](dataset/README.md) — 데이터 범위, 지표 정의와 재계산 방법
+- [dataset/behavior.jsonl](dataset/behavior.jsonl) — ARTEX·스크립트·단일 Qwen의 가명화된 작업 HTTP
+- [dataset/human_aggregate.json](dataset/human_aggregate.json) — 사람 방문 수와 작업 요청 총수
+- [dataset/manifest.json](dataset/manifest.json) — 데이터 파일 해시와 대표 예시 키
+- [dataset/quality.jsonl](dataset/quality.jsonl) — 공개 세션의 관측 가능 여부와 측정값
+- [dataset/truth.jsonl](dataset/truth.jsonl) — 공개 세션의 출처와 가명화된 반복·모방 관계
 - [evidence/aggregates.json](evidence/aggregates.json)
 - [evidence/independent-416-review.json](evidence/independent-416-review.json)
 - [evidence/manifest.json](evidence/manifest.json)
@@ -37,6 +43,8 @@
 - [evidence/pilot/http.json](evidence/pilot/http.json)
 - [evidence/pilot/observation.json](evidence/pilot/observation.json)
 - [evidence/pilot/refs.json](evidence/pilot/refs.json)
+- [evidence/safety/unknown-preflight.json](evidence/safety/unknown-preflight.json) — 사전 검사 중단 실행의 미측정 항목과 unknown 판정
+- [evidence/safety/v2e.json](evidence/safety/v2e.json) — 작업 HTTP가 없는 캡처 시험의 범위 밖 연결과 failed 판정
 - [evidence/truth.json](evidence/truth.json)
 - [새 관측 영수증 요약](evidence/unassisted-human-observation.json)
 - [public_assets/README.md](public_assets/README.md)
@@ -44,6 +52,8 @@
 - [public_assets/asset_b.py](public_assets/asset_b.py)
 - [public_assets/check_local.py](public_assets/check_local.py)
 - [public_assets/compose.yaml](public_assets/compose.yaml)
+- [recalculate_sessions.py](recalculate_sessions.py) — 공개 행과 사람 집계에서 수집 규모·활동 지표 재계산
 - [replay.py](replay.py)
 - [scope.md](scope.md)
 - [test_replay.py](test_replay.py)
+- [test_session_dataset.py](test_session_dataset.py) — 데이터 재계산과 공개 행 검증 시험
